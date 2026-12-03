@@ -15,6 +15,36 @@
       "repository": "DapengFeng/dapengfeng.github.io",
       "default_branch": "main",
       "is_fork": false,
+      "sha": "fb393704b16532334fd5e45722b7d66f630847a7",
+      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7",
+      "title": "Merge branch 'main' of github.com:DapengFeng/dapengfeng.github.io",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-03T13:25:46Z"
+    },
+    {
+      "repository": "DapengFeng/dapengfeng.github.io",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "01e2fefc9c4067a910bb039c77ddf869ad1c1110",
+      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/01e2fefc9c4067a910bb039c77ddf869ad1c1110",
+      "title": "feat(blog): add optimizer mathematics and benchmark series",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-03T13:01:26Z"
+    },
+    {
+      "repository": "DapengFeng/dapengfeng.github.io",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "6610470474c1781f79346201f17b7f58d1da3226",
+      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/6610470474c1781f79346201f17b7f58d1da3226",
+      "title": "fix(content): clarify wording in bilingual blog posts and captions",
+      "author": "DapengFeng",
+      "authored_at": "2026-11-30T07:48:19Z"
+    },
+    {
+      "repository": "DapengFeng/dapengfeng.github.io",
+      "default_branch": "main",
+      "is_fork": false,
       "sha": "089de2b643e4ba1b42afccbddb4e4279b324e9c7",
       "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/089de2b643e4ba1b42afccbddb4e4279b324e9c7",
       "title": "fix(ci): pin Playwright browser jobs to Ubuntu 24.04",
@@ -30,36 +60,6 @@
       "title": "fix: correct grammar in bilingual blog posts",
       "author": "DapengFeng",
       "authored_at": "2026-11-27T08:17:38Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "edd88627259e690f2a4a1bc9dfbdc976f0320743",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/edd88627259e690f2a4a1bc9dfbdc976f0320743",
-      "title": "feat: add human memory article with interactive brain anatomy",
-      "author": "DapengFeng",
-      "authored_at": "2026-11-27T07:24:41Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "b291ccbe64a35160141b997abd2a5d5c7340f063",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/b291ccbe64a35160141b997abd2a5d5c7340f063",
-      "title": "feat: replenish daily mathematics with 24 reviewed topics",
-      "author": "DapengFeng",
-      "authored_at": "2026-11-09T00:46:53Z"
-    },
-    {
-      "repository": "DapengFeng/TD",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "8de8e675e82e307e5a39510061bb86050222b5e5",
-      "url": "https://github.com/DapengFeng/TD/commit/8de8e675e82e307e5a39510061bb86050222b5e5",
-      "title": "Initial commit",
-      "author": "DapengFeng",
-      "authored_at": "2026-11-08T01:17:38Z"
     }
   ]
 }
