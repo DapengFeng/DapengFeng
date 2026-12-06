@@ -12,6 +12,16 @@
   },
   "commits": [
     {
+      "repository": "DapengFeng/dapengfeng.github.io",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "077789f08afb2374282c4fdde520b927f710750c",
+      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c",
+      "title": "feat(daily-math): schedule eight topics through December 24",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-06T01:24:15Z"
+    },
+    {
       "repository": "DapengFeng/civbridge",
       "default_branch": "main",
       "is_fork": false,
@@ -50,16 +60,6 @@
       "title": "fix(content): clarify wording in bilingual blog posts and captions",
       "author": "DapengFeng",
       "authored_at": "2026-11-30T07:48:19Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "089de2b643e4ba1b42afccbddb4e4279b324e9c7",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/089de2b643e4ba1b42afccbddb4e4279b324e9c7",
-      "title": "fix(ci): pin Playwright browser jobs to Ubuntu 24.04",
-      "author": "DapengFeng",
-      "authored_at": "2026-11-27T09:18:21Z"
     }
   ]
 }
