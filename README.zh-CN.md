@@ -21,11 +21,11 @@
 ### `$ git log --author=DapengFeng -5`
 
 <!--RECENT_COMMITS:START-->
+- `2026-12-11` `DapengFeng/dapengfeng.github.io` · [`0d1f610`](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc) — [feat\(math\): add 76 daily topics through March 10](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc)
 - `2026-12-06` `DapengFeng/dapengfeng.github.io` · [`077789f`](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c) — [feat\(daily\-math\): schedule eight topics through December 24](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c)
 - `2026-12-04` `DapengFeng/civbridge` · [`7b3a99f`](https://github.com/DapengFeng/civbridge/commit/7b3a99f667a269c054c5dc4de14b539d7883013e) — [Initial commit](https://github.com/DapengFeng/civbridge/commit/7b3a99f667a269c054c5dc4de14b539d7883013e)
 - `2026-12-03` `DapengFeng/dapengfeng.github.io` · [`fb39370`](https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7) — [Merge branch 'main' of github\.com:DapengFeng/dapengfeng\.github\.io](https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7)
 - `2026-12-03` `DapengFeng/dapengfeng.github.io` · [`01e2fef`](https://github.com/DapengFeng/dapengfeng.github.io/commit/01e2fefc9c4067a910bb039c77ddf869ad1c1110) — [feat\(blog\): add optimizer mathematics and benchmark series](https://github.com/DapengFeng/dapengfeng.github.io/commit/01e2fefc9c4067a910bb039c77ddf869ad1c1110)
-- `2026-11-30` `DapengFeng/dapengfeng.github.io` · [`6610470`](https://github.com/DapengFeng/dapengfeng.github.io/commit/6610470474c1781f79346201f17b7f58d1da3226) — [fix\(content\): clarify wording in bilingual blog posts and captions](https://github.com/DapengFeng/dapengfeng.github.io/commit/6610470474c1781f79346201f17b7f58d1da3226)
 
 <sub>Dates: UTC+08:00 · Up to 20 recently pushed public repositories scanned · Default branches only.</sub>
 <!--RECENT_COMMITS:END-->
