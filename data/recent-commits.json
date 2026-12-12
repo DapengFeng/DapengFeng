@@ -12,6 +12,16 @@
   },
   "commits": [
     {
+      "repository": "DapengFeng/eBookisle",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e",
+      "url": "https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e",
+      "title": "Initial commit",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-12T12:24:07Z"
+    },
+    {
       "repository": "DapengFeng/dapengfeng.github.io",
       "default_branch": "main",
       "is_fork": false,
@@ -50,16 +60,6 @@
       "title": "Merge branch 'main' of github.com:DapengFeng/dapengfeng.github.io",
       "author": "DapengFeng",
       "authored_at": "2026-12-03T13:25:46Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "01e2fefc9c4067a910bb039c77ddf869ad1c1110",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/01e2fefc9c4067a910bb039c77ddf869ad1c1110",
-      "title": "feat(blog): add optimizer mathematics and benchmark series",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-03T13:01:26Z"
     }
   ]
 }
