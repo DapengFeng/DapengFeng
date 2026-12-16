@@ -15,6 +15,16 @@
       "repository": "DapengFeng/ai-quota-tracy",
       "default_branch": "main",
       "is_fork": false,
+      "sha": "3203258e95dae88cc3ca8cc18aa287a1da432d25",
+      "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/3203258e95dae88cc3ca8cc18aa287a1da432d25",
+      "title": "feat: add GNOME quota tray for Codex and Antigravity",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-16T03:29:06Z"
+    },
+    {
+      "repository": "DapengFeng/ai-quota-tracy",
+      "default_branch": "main",
+      "is_fork": false,
       "sha": "d35c84231a88205d6bedcf15ca5fabd69bbb2f04",
       "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04",
       "title": "Initial commit",
@@ -50,16 +60,6 @@
       "title": "feat(daily-math): schedule eight topics through December 24",
       "author": "DapengFeng",
       "authored_at": "2026-12-06T01:24:15Z"
-    },
-    {
-      "repository": "DapengFeng/civbridge",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "7b3a99f667a269c054c5dc4de14b539d7883013e",
-      "url": "https://github.com/DapengFeng/civbridge/commit/7b3a99f667a269c054c5dc4de14b539d7883013e",
-      "title": "Initial commit",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-04T07:24:26Z"
     }
   ]
 }
