@@ -21,11 +21,11 @@
 ### `$ git log --author=DapengFeng -5`
 
 <!--RECENT_COMMITS:START-->
+- `2026-12-16` `DapengFeng/ai-quota-tracy` · [`d35c842`](https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04) — [Initial commit](https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04)
 - `2026-12-12` `DapengFeng/eBookisle` · [`6b4efd4`](https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e) — [Initial commit](https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e)
 - `2026-12-11` `DapengFeng/dapengfeng.github.io` · [`0d1f610`](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc) — [feat\(math\): add 76 daily topics through March 10](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc)
 - `2026-12-06` `DapengFeng/dapengfeng.github.io` · [`077789f`](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c) — [feat\(daily\-math\): schedule eight topics through December 24](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c)
 - `2026-12-04` `DapengFeng/civbridge` · [`7b3a99f`](https://github.com/DapengFeng/civbridge/commit/7b3a99f667a269c054c5dc4de14b539d7883013e) — [Initial commit](https://github.com/DapengFeng/civbridge/commit/7b3a99f667a269c054c5dc4de14b539d7883013e)
-- `2026-12-03` `DapengFeng/dapengfeng.github.io` · [`fb39370`](https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7) — [Merge branch 'main' of github\.com:DapengFeng/dapengfeng\.github\.io](https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7)
 
 <sub>Dates: UTC+08:00 · Up to 20 recently pushed public repositories scanned · Default branches only.</sub>
 <!--RECENT_COMMITS:END-->

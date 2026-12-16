@@ -12,6 +12,16 @@
   },
   "commits": [
     {
+      "repository": "DapengFeng/ai-quota-tracy",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "d35c84231a88205d6bedcf15ca5fabd69bbb2f04",
+      "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04",
+      "title": "Initial commit",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-16T03:15:31Z"
+    },
+    {
       "repository": "DapengFeng/eBookisle",
       "default_branch": "main",
       "is_fork": false,
@@ -50,16 +60,6 @@
       "title": "Initial commit",
       "author": "DapengFeng",
       "authored_at": "2026-12-04T07:24:26Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "fb393704b16532334fd5e45722b7d66f630847a7",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/fb393704b16532334fd5e45722b7d66f630847a7",
-      "title": "Merge branch 'main' of github.com:DapengFeng/dapengfeng.github.io",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-03T13:25:46Z"
     }
   ]
 }
