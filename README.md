@@ -21,11 +21,11 @@ I build systems that help robots **perceive and reconstruct the world**, and too
 ### `$ git log --author=DapengFeng -5`
 
 <!--RECENT_COMMITS:START-->
+- `2026-12-17` `DapengFeng/ai-quota-tracy` · [`7784bb4`](https://github.com/DapengFeng/ai-quota-tracy/commit/7784bb4c7d723a248c53e0127f726c963cabb416) — [feat: add Windows tray support and enable login startup on Windows and Ubuntu](https://github.com/DapengFeng/ai-quota-tracy/commit/7784bb4c7d723a248c53e0127f726c963cabb416)
 - `2026-12-16` `DapengFeng/ai-quota-tracy` · [`3203258`](https://github.com/DapengFeng/ai-quota-tracy/commit/3203258e95dae88cc3ca8cc18aa287a1da432d25) — [feat: add GNOME quota tray for Codex and Antigravity](https://github.com/DapengFeng/ai-quota-tracy/commit/3203258e95dae88cc3ca8cc18aa287a1da432d25)
 - `2026-12-16` `DapengFeng/ai-quota-tracy` · [`d35c842`](https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04) — [Initial commit](https://github.com/DapengFeng/ai-quota-tracy/commit/d35c84231a88205d6bedcf15ca5fabd69bbb2f04)
 - `2026-12-12` `DapengFeng/eBookisle` · [`6b4efd4`](https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e) — [Initial commit](https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e)
 - `2026-12-11` `DapengFeng/dapengfeng.github.io` · [`0d1f610`](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc) — [feat\(math\): add 76 daily topics through March 10](https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc)
-- `2026-12-06` `DapengFeng/dapengfeng.github.io` · [`077789f`](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c) — [feat\(daily\-math\): schedule eight topics through December 24](https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c)
 
 <sub>Dates: UTC+08:00 · Up to 20 recently pushed public repositories scanned · Default branches only.</sub>
 <!--RECENT_COMMITS:END-->

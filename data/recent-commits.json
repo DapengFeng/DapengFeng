@@ -15,6 +15,16 @@
       "repository": "DapengFeng/ai-quota-tracy",
       "default_branch": "main",
       "is_fork": false,
+      "sha": "7784bb4c7d723a248c53e0127f726c963cabb416",
+      "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/7784bb4c7d723a248c53e0127f726c963cabb416",
+      "title": "feat: add Windows tray support and enable login startup on Windows and Ubuntu",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-17T11:45:08Z"
+    },
+    {
+      "repository": "DapengFeng/ai-quota-tracy",
+      "default_branch": "main",
+      "is_fork": false,
       "sha": "3203258e95dae88cc3ca8cc18aa287a1da432d25",
       "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/3203258e95dae88cc3ca8cc18aa287a1da432d25",
       "title": "feat: add GNOME quota tray for Codex and Antigravity",
@@ -50,16 +60,6 @@
       "title": "feat(math): add 76 daily topics through March 10",
       "author": "DapengFeng",
       "authored_at": "2026-12-11T00:43:18Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "077789f08afb2374282c4fdde520b927f710750c",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/077789f08afb2374282c4fdde520b927f710750c",
-      "title": "feat(daily-math): schedule eight topics through December 24",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-06T01:24:15Z"
     }
   ]
 }
