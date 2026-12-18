@@ -15,6 +15,16 @@
       "repository": "DapengFeng/ai-quota-tracy",
       "default_branch": "main",
       "is_fork": false,
+      "sha": "b9d5cce25677fb3ae5d0025b66e9f00d9934e9b1",
+      "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/b9d5cce25677fb3ae5d0025b66e9f00d9934e9b1",
+      "title": "fix: prevent terminal flashes during Windows quota refreshes",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-18T14:30:22Z"
+    },
+    {
+      "repository": "DapengFeng/ai-quota-tracy",
+      "default_branch": "main",
+      "is_fork": false,
       "sha": "7784bb4c7d723a248c53e0127f726c963cabb416",
       "url": "https://github.com/DapengFeng/ai-quota-tracy/commit/7784bb4c7d723a248c53e0127f726c963cabb416",
       "title": "feat: add Windows tray support and enable login startup on Windows and Ubuntu",
@@ -50,16 +60,6 @@
       "title": "Initial commit",
       "author": "DapengFeng",
       "authored_at": "2026-12-12T12:24:07Z"
-    },
-    {
-      "repository": "DapengFeng/dapengfeng.github.io",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc",
-      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/0d1f6105d9f1d4eb375bab1d53829f861d2d5fcc",
-      "title": "feat(math): add 76 daily topics through March 10",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-11T00:43:18Z"
     }
   ]
 }
