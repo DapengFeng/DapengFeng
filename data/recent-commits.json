@@ -12,6 +12,16 @@
   },
   "commits": [
     {
+      "repository": "DapengFeng/dapengfeng.github.io",
+      "default_branch": "main",
+      "is_fork": false,
+      "sha": "f727fe91a8a1b89ee709816a435c4b802f8fb49b",
+      "url": "https://github.com/DapengFeng/dapengfeng.github.io/commit/f727fe91a8a1b89ee709816a435c4b802f8fb49b",
+      "title": "feat(blog): add interactive chip design workflow and tool comparisons",
+      "author": "DapengFeng",
+      "authored_at": "2026-12-22T04:17:25Z"
+    },
+    {
       "repository": "DapengFeng/ai-quota-tracy",
       "default_branch": "main",
       "is_fork": false,
@@ -50,16 +60,6 @@
       "title": "Initial commit",
       "author": "DapengFeng",
       "authored_at": "2026-12-16T03:15:31Z"
-    },
-    {
-      "repository": "DapengFeng/eBookisle",
-      "default_branch": "main",
-      "is_fork": false,
-      "sha": "6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e",
-      "url": "https://github.com/DapengFeng/eBookisle/commit/6b4efd465ba8281e1e0593971bc9eb0d70ca5e4e",
-      "title": "Initial commit",
-      "author": "DapengFeng",
-      "authored_at": "2026-12-12T12:24:07Z"
     }
   ]
 }
